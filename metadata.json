@@ -1,0 +1,6 @@
+{
+  "name": "MIUI Recorder",
+  "description": "A professionally styled MIUI themed screen recorder for Android using clean Material 3 design and MediaProjection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
